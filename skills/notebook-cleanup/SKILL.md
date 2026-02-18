@@ -1,12 +1,22 @@
 ---
 name: notebook-cleanup
 description: |
-  Use this skill when the user wants to clean up, refactor, or standardize a Python Jupyter notebook
-  (PEP8-ish style, clearer structure, reproducible top-to-bottom run) while preserving behavior and outputs.
-  Do NOT use for general Python scripts unless the user explicitly says it is a notebook or provides an .ipynb.
-argument-hint: "[path-to-notebook.ipynb] (optional)"
-disable-model-invocation: false
-allowed-tools: Read, Grep, Edit, Bash
+  Comprehensive Jupyter notebook cleanup and refactoring for Python notebooks (.ipynb files).
+  
+  Use this skill when users want to:
+  - Clean up or refactor a Jupyter notebook
+  - Standardize notebook structure and formatting
+  - Improve code organization and readability
+  - Make notebooks reproducible (top-to-bottom execution)
+  - Convert notebooks to Jupytext percent format (.py)
+  - Apply PEP8-style conventions to notebook code
+  - Eliminate code duplication in notebooks
+  - Add proper documentation and structure to notebooks
+  
+  The skill focuses on preserving behavior and outputs while improving code quality,
+  structure, and maintainability. Outputs cleaned notebooks in Jupytext percent format.
+  
+  Do NOT use for general Python scripts unless explicitly identified as notebooks or .ipynb files.
 ---
 
 # Notebook cleanup skill (Jupyter)
@@ -136,6 +146,15 @@ If content is too long to rewrite fully in one response, prioritize:
 - any state/order bugs
 and clearly list what remains.
 
-## Use supporting files
-- Use TEMPLATE.md to keep output consistent.
-- Use examples/expected-output.md to match formatting.
+## Supporting References
+
+For detailed examples and templates:
+
+- **references/TEMPLATE.md**: Shows the mandatory Jupytext percent format structure with key formatting rules
+- **references/expected-output.md**: Provides a complete before/after example demonstrating all cleanup improvements
+
+Read these files when you need:
+- Clarification on the exact output format
+- Examples of how to structure the YAML header
+- Reference for how to organize markdown and code cells
+- Examples of typical cleanup transformations
