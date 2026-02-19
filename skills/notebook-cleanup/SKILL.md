@@ -17,6 +17,11 @@ description: |
   structure, and maintainability. Outputs cleaned notebooks in Jupytext percent format.
   
   Do NOT use for general Python scripts unless explicitly identified as notebooks or .ipynb files.
+argument-hint: <ipynb-file>
+metadata:
+  author: "Aschwin Schilperoort"
+  version: "0.0.1"
+
 ---
 
 # Notebook cleanup skill (Jupyter)
