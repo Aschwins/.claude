@@ -32,10 +32,12 @@ Skills are modular packages that extend Claude's capabilities with specialized k
 ### Available Skills
 
 #### Core Utilities
+
 - **[notebook-cleanup](skills/notebook-cleanup/)**: Comprehensive Jupyter notebook cleanup and refactoring.
 - **[skill-creator](skills/skill-creator/)**: Complete guide for creating effective Claude skills.
 
 #### Agent Workflow (AIHero)
+
 - **[grill-me](skills/grill-me/)**: Interview the user relentlessly about a plan or design to reach shared understanding.
 - **[write-a-prd](skills/write-a-prd/)**: Create a PRD through user interview, codebase exploration, and module design.
 - **[prd-to-issues](skills/prd-to-issues/)**: Break a PRD into independently-grabbable GitHub issues.
@@ -43,6 +45,7 @@ Skills are modular packages that extend Claude's capabilities with specialized k
 - **[improve-codebase-architecture](skills/improve-codebase-architecture/)**: Explore your codebase to find opportunities for architectural improvement.
 
 #### UI/UX Design & Frontend (Impeccable)
+
 - **[adapt](skills/adapt/)**: Adapt designs for different screen sizes, devices, and platforms.
 - **[animate](skills/animate/)**: Enhance features with purposeful animations and micro-interactions.
 - **[arrange](skills/arrange/)**: Improve layout, spacing, and visual rhythm.
@@ -87,6 +90,18 @@ cd claude-config
 ```
 
 Skills in the workspace's `.claude/skills/` directory are automatically available.
+
+### Option 3: Clone to ~/.agents for Codex
+
+If you are using Codex, you can clone this repository directly to your `.agents` directory:
+
+```bash
+# Backup existing .agents directory if it exists
+mv ~/.agents ~/.agents.backup
+
+# Clone this repository
+git clone https://github.com/yourusername/claude-config.git ~/.agents
+```
 
 ## Creating New Skills
 
